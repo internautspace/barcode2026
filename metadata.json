@@ -1,0 +1,5 @@
+{
+  "name": "Remix: EAN 13 + Barcode 128 PDF Generator",
+  "description": "Profesionální generátor čárových kódů CODE 128 a EAN 13 do CMYK PDF s textem v křivkách.",
+  "requestFramePermissions": []
+}

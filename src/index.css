@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: 'Swis721 TL';
+  src: url('https://grafika.dekmkt.cz/swiss/fonts/swiss-721-tl.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'EAN Barcode';
+  src: url('https://grafika.dekmkt.cz/ean13/eanbwrp36tt.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Swis721 TL", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Swis721 TL", serif;
+  --font-barcode: "EAN Barcode", monospace;
+}
